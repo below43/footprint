@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.5
+
+- Added `footprint.colorTarget: "statusBarAndTitleBar"` to color both the footer and header.
+- Added readable labels for color target settings.
+- Changing the color target no longer removes your own colors from the unused area.
+
 ## 1.1.1
 
 - Fixed workspace colours changing when other workspaces are opened or closed.

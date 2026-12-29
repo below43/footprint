@@ -62,6 +62,7 @@ If you regularly work across several VS Code windows, Footprint makes it easier 
 - Automatic deterministic workspace colors
 - Custom workspace colors
 - Active and inactive status bar theming
+- Color the Status Bar (footer), Title Bar (header), or both
 - Perceptual color selection
 - No project configuration required
 - No external services
@@ -70,6 +71,12 @@ If you regularly work across several VS Code windows, Footprint makes it easier 
 ### Settings
 
 - `footprint.enableStatusBarColor` - enable or disable Footprint color theming
+- `footprint.colorTarget` - choose where the color appears:
+  - `statusBar` (default) - footer only
+  - `statusBarAndTitleBar` - footer and header
+  - `titleBar` - header only
+
+Title Bar colors require the custom title bar (`"window.titleBarStyle": "custom"`).
 
 ### Privacy
 
@@ -109,7 +116,7 @@ Create a VSIX package from the project root:
 npm run package
 ```
 
-This runs `npm run compile` and then `vsce package`, producing a `.vsix` file in the project root (for example, `footprint-1.1.4.vsix`).
+This runs `npm run compile` and then `vsce package`, producing a `.vsix` file in the project root (for example, `footprint-1.2.5.vsix`).
 
 Optional checks before packaging:
 
@@ -130,6 +137,9 @@ npm run compile
 2. Press `F5` in VS Code to open an Extension Development Host window.
 3. In that window, open a folder or workspace.
 4. Confirm the status bar is colored in both active and inactive window states.
+5. Change `footprint.colorTarget` to `statusBar` and confirm only the status bar is colored.
+6. Change `footprint.colorTarget` to `statusBarAndTitleBar` and confirm both are colored.
+
 
 Fast iteration while editing:
 
