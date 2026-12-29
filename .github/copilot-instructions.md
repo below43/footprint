@@ -8,11 +8,9 @@ Every VS Code workspace gets a stable, attractive colour automatically so the us
 
 ## UX
 
-The Status Bar is the only strong visual treatment.
-
 Do not use:
 - `window.activeBorder`
-- Do not modify workspace files or repository settings.
+- Do not modify repository settings.
 - `window.inactiveBorder`
 - DOM hacks
 
@@ -49,6 +47,14 @@ Only manage:
 - `statusBarItem.hoverBackground`
 - `statusBar.debuggingBackground`
 - `statusBar.debuggingForeground`
+- `statusBar.inactiveBackground`
+- `statusBar.inactiveForeground`
+
+Optionally manage:
+- `titleBar.activeBackground`
+- `titleBar.activeForeground`
+- `titleBar.inactiveBackground`
+- `titleBar.inactiveForeground`
 
 Do not manage window borders.
 
