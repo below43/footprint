@@ -2,7 +2,7 @@
 	"name": "footprint",
 	"displayName": "Footprint",
 	"description": "Automatic visual identity for VS Code workspaces.",
-	"version": "1.2.2",
+	"version": "1.2.4",
 	"publisher": "waka",
 	"repository": {
 		"type": "git",
@@ -49,20 +49,7 @@
 				"footprint.enableStatusBarColor": {
 					"type": "boolean",
 					"default": true,
-					"description": "Apply the Footprint color to the selected UI target."
-				},
-				"footprint.colorTarget": {
-					"type": "string",
-					"default": "statusBar",
-					"enum": [
-						"statusBar",
-						"titleBar"
-					],
-					"markdownEnumDescriptions": [
-						"Apply the Footprint color to the Status Bar.",
-						"Apply the Footprint color to the Title Bar."
-					],
-					"description": "Choose where Footprint applies workspace colors."
+					"description": "Apply the Footprint color to the VS Code Status Bar."
 				}
 			}
 		}
